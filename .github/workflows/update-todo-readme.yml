@@ -1,7 +1,9 @@
 name: Sync Complete TODO List
 
 on:
-  workflow_dispatch:
+  push:
+    branches:
+      - dev
 
 permissions:
   contents: write
